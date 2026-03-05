@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """scene_check_tool.launcher
 
 Safe entrypoint for the Scene Cleanup / Check tool.
