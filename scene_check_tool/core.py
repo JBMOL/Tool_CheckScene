@@ -233,7 +233,7 @@ def detect_duplicate_meshes(log: list[str], rename_duplicates: bool = False):
 
 def clean_scene_with_log(rename_duplicates: bool = False) -> str:
     log: list[str] = []
-    log.append(f"====== STARTING SCENE CLEANUP (V{TOOL_VERSION}) ======\n")
+    log.append(f"====== STARTING SCENE CLEANUP ({TOOL_VERSION}) ======\n")
 
     ctrls_ok = reset_ctrl_attributes(log)
     unused_ok = delete_unused_nodes(log)
